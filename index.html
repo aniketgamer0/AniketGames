@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover trending Android games, simulator games, racing games and horror games on OPX GAMER.">
+<meta name="theme-color" content="#080d1b">
+<title>OPX GAMER | Discover Your Next Game</title>
+<style>
+:root{--bg:#080d1b;--panel:#111a30;--panel2:#17233e;--blue:#287cff;--cyan:#22d3ee;--text:#f4f7ff;--muted:#aab6cf}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{background:#0b1223;border-bottom:1px solid #202c48;position:sticky;top:0;z-index:10}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.6px;font-size:21px}
+.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#20d5ef,#2368ff);display:grid;place-items:center;color:#061020;font-size:22px;box-shadow:0 0 24px #287cff55}
+nav{display:flex;gap:22px;color:#c4cde0;font-size:14px}nav a:hover{color:var(--cyan)}
+.hero{padding:66px 0 54px;background:radial-gradient(ellipse at 80% 20%,#174b91 0,transparent 35%),radial-gradient(ellipse at 10% 80%,#123c68 0,transparent 36%),linear-gradient(120deg,#101b37,#080d1b 70%);border-bottom:1px solid #1b2945}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:30px}
+.eyebrow{color:var(--cyan);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(36px,6vw,66px);line-height:1.04;margin:13px 0 16px;letter-spacing:-1.8px}
+h1 span{color:#48a4ff}.lead{color:#c0cbe0;line-height:1.7;max-width:570px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:12px;background:linear-gradient(135deg,#328dff,#2356e8);font-weight:800;border:1px solid #5aa7ff;box-shadow:0 8px 25px #1769e955}
+.btn.secondary{background:#121e35;border-color:#2d496d;box-shadow:none}
+.hero-art{min-height:260px;border-radius:24px;border:1px solid #34547f;background:linear-gradient(145deg,#1b3967,#10182d 55%,#0b1221);display:grid;place-items:center;position:relative;overflow:hidden}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #4aa5ff44;border-radius:50%;width:270px;height:270px}
+.hero-art:after{width:190px;height:190px}
+.controller{font-size:100px;filter:drop-shadow(0 12px 24px #0009);z-index:1}
+.art-label{position:absolute;bottom:18px;left:20px;color:#d8eaff;font-weight:800;letter-spacing:2px;font-size:12px}
+.section{padding:42px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:20px}
+.kicker{color:var(--cyan);font-size:12px;font-weight:900;letter-spacing:1.8px;text-transform:uppercase}
+h2{font-size:28px;margin:7px 0 0}.sub{color:var(--muted);font-size:14px;margin-top:8px}
+.searchbar{display:flex;gap:8px;max-width:380px;width:100%}
+.searchbar input{width:100%;min-width:0;background:#101a2e;border:1px solid #304363;color:white;border-radius:12px;padding:13px 14px;outline:none}
+.searchbar input:focus{border-color:#43a5ff}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0 24px}
+.chip{border:1px solid #2c3d5c;background:#101a2e;color:#c5d2e9;padding:9px 14px;border-radius:999px;font-size:13px;cursor:pointer}
+.chip.active,.chip:hover{background:#1c5cbd;border-color:#4c9cff;color:white}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid #263653;border-radius:18px;overflow:hidden;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:#3c8de9;box-shadow:0 14px 30px #0004}
+.cover{height:155px;display:grid;place-items:center;font-size:65px;position:relative;background:linear-gradient(135deg,#183d6b,#15203b)}
+.cover.car{background:linear-gradient(135deg,#5b2a22,#192d52)}.cover.horror{background:linear-gradient(135deg,#421e4c,#101b32)}.cover.sim{background:linear-gradient(135deg,#155b59,#1b2b49)}.cover.action{background:linear-gradient(135deg,#5a3a18,#1c2a4a)}
+.tag{position:absolute;top:12px;left:12px;background:#1bc9e8;color:#062034;font-size:10px;font-weight:900;padding:6px 9px;border-radius:7px;text-transform:uppercase}
+.card-body{padding:16px}.card h3{font-size:17px;margin:0 0 9px}.meta{font-size:12px;color:#9eb0cf;display:flex;gap:10px;flex-wrap:wrap}
+.card-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:17px;padding-top:13px;border-top:1px solid #283754}
+.size{font-size:12px;color:#9eacc6}.download{background:#2678f5;color:white;border:0;border-radius:9px;padding:9px 12px;font-weight:800;font-size:12px;cursor:pointer}
+.notice{margin-top:22px;padding:15px 17px;border-radius:13px;background:#101a2d;border:1px solid #283b5b;color:#aebdd5;font-size:12px;line-height:1.6}
+.empty{display:none;color:#b7c5dd;padding:25px;text-align:center;background:#101a2e;border-radius:14px}
+footer{border-top:1px solid #202c48;padding:28px 0;color:#9eacc6;font-size:13px}
+.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+footer a{color:#d8e5fb;margin-left:13px}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:200px}.grid{grid-template-columns:repeat(2,1fr)}nav{display:none}.section-head{align-items:start;flex-direction:column}.searchbar{max-width:none}}
+@media(max-width:520px){.grid{grid-template-columns:1fr 1fr;gap:11px}.cover{height:112px;font-size:48px}.card-body{padding:12px}.card h3{font-size:14px;line-height:1.3}.meta{font-size:11px}.download{padding:8px 9px}.size{font-size:10px}.hero{padding:48px 0 38px}.controller{font-size:78px}h2{font-size:24px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><span class="logo">OPX</span><span>OPX <span style="color:#43a5ff">GAMER</span></span></a>
+  <nav><a href="#games">Games</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="#games" style="padding:10px 14px;font-size:13px">Explore Games</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+ <div><div class="eyebrow">Welcome to OPX GAMER</div><h1>Discover your next<br><span>gaming adventure.</span></h1>
+ <p class="lead">Explore trending Android games, driving simulators, racing games and more. Find your next favourite game in one place.</p>
+ <div class="actions"><a class="btn" href="#games">⬇ Explore Games</a><a class="btn secondary" href="#categories">🎮 Browse Categories</a></div></div>
+ <div class="hero-art"><div class="controller">🎮</div><div class="art-label">PLAY • EXPLORE • REPEAT</div></div>
+</div></section>
+<section class="section wrap" id="games">
+ <div class="section-head"><div><div class="kicker">⚡ Trending now</div><h2>Latest Games</h2><div class="sub">Discover games picked for the OPX GAMER community.</div></div>
+ <div class="searchbar"><input id="search" type="search" placeholder="Search games..." aria-label="Search games"></div></div>
+ <div class="filters" id="categories">
+  <button class="chip active" data-filter="all">All Games</button><button class="chip" data-filter="car">Car & Racing</button><button class="chip" data-filter="sim">Simulator</button><button class="chip" data-filter="action">Action</button><button class="chip" data-filter="horror">Horror</button>
+ </div>
+ <div class="grid" id="gameGrid">
+  <article class="card" data-category="sim" data-name="Indian Desi Life Simulator 3D"><div class="cover sim"><span class="tag">Featured</span>🏍️</div><div class="card-body"><h3>Indian Desi Life Simulator 3D</h3><div class="meta"><span>Simulator Games</span><span>Android</span></div><div class="card-bottom"><span class="size">Check store for size</span><a class="download" target="_blank" rel="noopener" href="https://play.google.com/store/search?q=Indian%20Desi%20Life%20Simulator%203D&c=apps">Download ↗</a></div></div></article>
+  <article class="card" data-category="car" data-name="Truckers of Europe 3"><div class="cover car"><span class="tag">Popular</span>🚛</div><div class="card-body"><h3>Truckers of Europe 3</h3><div class="meta"><span>Truck & Bus Games</span><span>Android</span></div><div class="card-bottom"><span class="size">Check store for size</span><a class="download" target="_blank" rel="noopener" href="https://play.google.com/store/search?q=Truckers%20of%20Europe%203&c=apps">Download ↗</a></div></div></article>
+  <article class="card" data-category="car" data-name="Car Parking Multiplayer"><div class="cover car">🚘</div><div class="card-body"><h3>Car Parking Multiplayer</h3><div class="meta"><span>Car Games</span><span>Android</span></div><div class="card-bottom"><span class="size">Check store for size</span><a class="download" target="_blank" rel="noopener" href="https://play.google.com/store/search?q=Car%20Parking%20Multiplayer&c=apps">Download ↗</a></div></div></article>
+  <article class="card" data-category="action" data-name="Subway Surfers"><div class="cover action">🏃</div><div class="card-body"><h3>Subway Surfers</h3><div class="meta"><span>Action Games</span><span>Android</span></div><div class="card-bottom"><span class="size">Check store for size</span><a class="download" target="_blank" rel="noopener" href="https://play.google.com/store/search?q=Subway%20Surfers&c=apps">Download ↗</a></div></div></article>
+  <article class="card" data-category="horror" data-name="Granny"><div class="cover horror"><span class="tag">Horror</span>👻</div><div class="card-body"><h3>Granny</h3><div class="meta"><span>Horror Games</span><span>Android</span></div><div class="card-bottom"><span class="size">Check store for size</span><a class="download" target="_blank" rel="noopener" href="https://play.google.com/store/search?q=Granny%20game&c=apps">Download ↗</a></div></div></article>
+  <article class="card" data-category="sim" data-name="Bus Simulator Indonesia"><div class="cover sim">🚌</div><div class="card-body"><h3>Bus Simulator Indonesia</h3><div class="meta"><span>Simulator Games</span><span>Android</span></div><div class="card-bottom"><span class="size">Check store for size</span><a class="download" target="_blank" rel="noopener" href="https://play.google.com/store/search?q=Bus%20Simulator%20Indonesia&c=apps">Download ↗</a></div></div></article>
+ </div>
+ <div class="empty" id="empty">No games found. Try another search.</div>
+ <div class="notice">Download buttons currently open the Google Play search page for each game. Before publishing, check each game's official listing and replace or confirm the links. OPX GAMER does not host game APK files.</div>
+</section>
+<section class="section wrap" id="about" style="padding-top:5px"><div class="kicker">About us</div><h2>Welcome to OPX GAMER</h2><p class="lead">OPX GAMER is a game discovery page made for players who love exploring new mobile games. We share game information and links to official download sources.</p></section>
+</main>
+<footer><div class="wrap footer-row"><span>© 2026 OPX GAMER. All rights reserved.</span><span id="contact"><a href="mailto:your-email@example.com">Contact</a><a href="#about">About</a><a href="#games">Games</a></span></div></footer>
+<script>
+const search=document.getElementById('search'),cards=[...document.querySelectorAll('.card')],chips=[...document.querySelectorAll('.chip')],empty=document.getElementById('empty');let filter='all';
+function update(){let q=search.value.toLowerCase().trim(),shown=0;cards.forEach(c=>{let ok=(filter==='all'||c.dataset.category===filter)&&c.dataset.name.toLowerCase().includes(q);c.style.display=ok?'':'none';if(ok)shown++});empty.style.display=shown?'none':'block'}
+search.addEventListener('input',update);chips.forEach(b=>b.addEventListener('click',()=>{chips.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));
+</script>
+</body>
+</html>
