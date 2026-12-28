@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aniketgamer0.github.io/AniketGames/sitemap.xml
