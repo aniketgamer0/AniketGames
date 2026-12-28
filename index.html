@@ -11,7 +11,7 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif;overflow-x:hidden}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 12% 5%,#53218b55,transparent 38%),radial-gradient(ellipse at 90% 35%,#075b8050,transparent 34%);z-index:-1}
 a{color:inherit}header{height:76px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#090817d9;backdrop-filter:blur(18px);position:sticky;top:0;z-index:10}
-.brand{display:flex;align-items:center;gap:11px;font-weight:1000;letter-spacing:1.3px;font-size:24px}.brand-mark{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(140deg,#b56cff,#4b38d6 58%,#25d8e8);box-shadow:0 0 26px #9a61ff70;font-size:18px}.brand span:last-child{color:var(--cyan)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}.brand-logo{width:48px;height:48px;object-fit:cover;border-radius:50%;border:2px solid #c58cff;box-shadow:0 0 20px #9a61ff80}.brand-name{display:flex;flex-direction:column;color:#fff;font-size:20px;font-weight:1000;line-height:1.05;letter-spacing:1px}.brand-name small{color:var(--cyan);font-size:9px;letter-spacing:2px;margin-top:5px;font-weight:900}
 nav{display:flex;gap:26px}nav a{text-decoration:none;color:#d9d3ef;font-weight:700;font-size:14px}nav a:hover{color:var(--cyan)}
 .hero{max-width:1240px;margin:auto;padding:72px 6% 55px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:38px;min-height:460px}
 .kicker{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid #a66bff66;background:#a66bff15;border-radius:30px;color:#d8baff;font-size:11px;font-weight:900;letter-spacing:2px}
@@ -49,7 +49,7 @@ footer{border-top:1px solid var(--line);padding:26px 6%;text-align:center;color:
 </style>
 </head>
 <body>
-<header><a class="brand" href="#" style="text-decoration:none"><span class="brand-mark">OPX</span><span>OPX <span>GAMER</span></span></a><nav><a href="#games">GAMES</a><a href="#about">ABOUT</a><button class="admin-open" id="adminOpen" type="button">ADMIN LOGIN</button></nav></header>
+<header><a class="brand" href="#" aria-label="OPX GAMER - ANIKET GAMING"><img class="brand-logo" src="assets/aniket-gaming-logo.jpg" alt="ANIKET GAMING logo"><span class="brand-name">OPX GAMER<small>ANIKET GAMING</small></span></a><nav><a href="#games">GAMES</a><a href="#about">ABOUT</a><button class="admin-open" id="adminOpen" type="button">ADMIN LOGIN</button></nav></header>
 <section class="hero">
 <div><div class="kicker">✦ THE ULTIMATE GAMING HUB</div><h1>YOUR NEXT<br>GAME <em>STARTS HERE.</em></h1><p>Discover driving adventures and simulator worlds with real gameplay screenshots and official Google Play links.</p><div class="search"><input id="search" type="search" placeholder="Search games..." aria-label="Search games"><button onclick="filterGames()">SEARCH ↗</button></div></div>
 <div class="hero-art"><div class="orbit"></div><div class="console"><div><div class="console-logo">OPX <span>GAMER</span></div><div class="console-sub">PLAY • DISCOVER • ENJOY</div></div></div><div class="float-chip chip-one">✦ GAME ON</div><div class="float-chip chip-two">⚡ LEVEL UP</div></div>
