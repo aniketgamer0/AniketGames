@@ -6,29 +6,30 @@
 <meta name="description" content="OPX GAMER - Indian mobile games, driving games and simulator games. Discover games and find official download pages.">
 <title>OPX GAMER | Play • Discover • Enjoy</title>
 <style>
-:root{--bg:#090817;--panel:#15132b;--panel2:#211b3c;--purple:#9b5cff;--cyan:#38e5ff;--green:#39e58c;--muted:#b8b3d0}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#241448 0,#090817 55%);color:#fff;font-family:Arial,Helvetica,sans-serif}
-header{padding:22px 6%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid #ffffff18}
-.logo{font-size:27px;font-weight:900;letter-spacing:1px}.logo span{color:var(--cyan)}
-nav a{color:#ddd5ff;text-decoration:none;margin-left:18px;font-size:14px}
-.hero{padding:54px 6% 38px;text-align:center}.eyebrow{color:var(--cyan);letter-spacing:4px;font-weight:bold;font-size:12px}
-h1{font-size:clamp(36px,7vw,68px);margin:12px 0;background:linear-gradient(90deg,#fff,#c39aff,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{color:var(--muted);font-size:16px;line-height:1.6;margin:0 auto 24px;max-width:620px}
-.search{display:flex;max-width:600px;margin:auto;background:#fff;border-radius:14px;padding:6px;box-shadow:0 0 30px #9b5cff40}
-.search input{flex:1;min-width:0;border:0;outline:0;padding:13px 14px;font-size:15px;border-radius:10px;color:#171329}
-.search button{border:0;border-radius:10px;padding:0 20px;background:var(--purple);color:white;font-weight:bold}
-main{padding:20px 6% 60px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
-h2{font-size:25px;margin:14px 0 6px}.sub{color:var(--muted);font-size:13px}
+:root{--bg:#080713;--panel:#15132b;--panel2:#211b3c;--purple:#a66bff;--cyan:#45eaff;--green:#5af0a0;--muted:#bdb8d5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#382064 0,#100c23 38%,#080713 76%);color:#fff;font-family:Arial,Helvetica,sans-serif;min-height:100vh}
+header{position:sticky;top:0;z-index:5;padding:17px 6%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#0b0918d9;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff18}
+.logo{font-size:28px;font-weight:950;letter-spacing:1.5px;text-shadow:0 0 22px #a66bff55}.logo span{color:var(--cyan)}
+nav a{color:#e5ddff;text-decoration:none;margin-left:18px;font-size:14px;font-weight:700}nav a:hover{color:var(--cyan)}
+.hero{padding:58px 6% 42px;text-align:center;position:relative;overflow:hidden}.eyebrow{display:inline-block;color:var(--cyan);letter-spacing:3px;font-weight:bold;font-size:11px;padding:8px 13px;border:1px solid #45eaff44;border-radius:30px;background:#45eaff0d}
+h1{font-size:clamp(36px,7vw,70px);line-height:1.05;margin:17px 0;background:linear-gradient(90deg,#fff,#c39aff,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 24px #a66bff25)}
+.hero p{color:var(--muted);font-size:16px;line-height:1.7;margin:0 auto 25px;max-width:620px}
+.search{display:flex;max-width:620px;margin:auto;background:#fff;border:1px solid #ffffff60;border-radius:15px;padding:6px;box-shadow:0 0 34px #9b5cff45}
+.search input{flex:1;min-width:0;border:0;outline:0;padding:14px 15px;font-size:15px;border-radius:10px;color:#171329}
+.search button{border:0;border-radius:11px;padding:0 22px;background:linear-gradient(135deg,#a66bff,#7541d8);color:white;font-weight:900;letter-spacing:.5px;cursor:pointer}
+main{padding:22px 6% 65px;max-width:1500px;margin:auto}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+h2{font-size:27px;margin:14px 0 6px;letter-spacing:.2px}.sub{color:var(--muted);font-size:13px}
 .filters{display:flex;gap:9px;flex-wrap:wrap;margin:22px 0}
-.filters button{background:#17142c;color:#dcd5f5;border:1px solid #ffffff20;padding:9px 15px;border-radius:30px;cursor:pointer}
-.filters button.active,.filters button:hover{background:var(--purple);color:#fff;border-color:var(--purple)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.card{background:linear-gradient(145deg,#1c1936,#100f20);border:1px solid #ffffff18;border-radius:18px;overflow:hidden;box-shadow:0 12px 28px #0005;transition:.2s}
-.card:hover{transform:translateY(-4px);border-color:#9b5cff88}
-.art{height:145px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:23px;font-weight:900;letter-spacing:1px;padding:16px;text-shadow:0 3px 14px #000}
-.art small{display:block;font-size:11px;letter-spacing:3px;margin-top:8px;color:#ffffffc9}
+.filters button{background:#17142c;color:#dcd5f5;border:1px solid #ffffff20;padding:10px 16px;border-radius:30px;cursor:pointer;font-weight:700;transition:.2s}
+.filters button.active,.filters button:hover{background:linear-gradient(135deg,#a66bff,#7541d8);color:#fff;border-color:transparent;box-shadow:0 5px 18px #9b5cff35}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:20px}
+.card{background:linear-gradient(145deg,#201a3d,#100f20 75%);border:1px solid #ffffff1c;border-radius:20px;overflow:hidden;box-shadow:0 14px 32px #0006;transition:transform .22s,border-color .22s,box-shadow .22s}
+.card:hover{transform:translateY(-6px);border-color:#a66bff99;box-shadow:0 20px 42px #0008,0 0 22px #9b5cff18}
+.art{height:165px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:25px;font-weight:950;letter-spacing:1.2px;padding:16px;text-shadow:0 3px 14px #000;position:relative;isolation:isolate}
+.art:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#ffffff12,transparent 48%,#0005);z-index:-1}
+.art small{display:block;font-size:11px;letter-spacing:3px;margin-top:9px;color:#ffffffd9}
 .a1{background:linear-gradient(135deg,#ff7a18,#af1d7d 55%,#31106b)}.a2{background:linear-gradient(135deg,#0c8c65,#143e9c 60%,#091a39)}.a3{background:linear-gradient(135deg,#f4a340,#a52b35 55%,#35113c)}.a4{background:linear-gradient(135deg,#399d43,#145c7a 60%,#10283d)}.a5{background:linear-gradient(135deg,#d58b38,#7b3b24 55%,#261b3a)}
-.info{padding:16px}.tag{display:inline-block;font-size:11px;color:var(--cyan);background:#38e5ff18;padding:5px 9px;border-radius:20px}
+.info{padding:18px}.info h3{letter-spacing:.2px}.info p{min-height:44px}.btn{transition:.2s}.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}.tag{display:inline-block;font-size:11px;color:var(--cyan);background:#38e5ff18;padding:5px 9px;border-radius:20px}
 .info h3{margin:12px 0 8px;font-size:18px}.info p{margin:0 0 15px;color:var(--muted);font-size:13px;line-height:1.5;min-height:39px}
 .btn{display:block;text-align:center;text-decoration:none;background:var(--green);color:#07170f;padding:11px;border-radius:10px;font-weight:800;font-size:13px}
 .note{margin-top:25px;padding:15px;border:1px solid #ffffff1b;background:#ffffff08;border-radius:12px;color:var(--muted);font-size:13px;line-height:1.6}
