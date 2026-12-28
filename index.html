@@ -80,7 +80,7 @@ footer{border-top:1px solid var(--line);padding:26px 6%;text-align:center;color:
     <label for="gameName">Game name</label><input id="gameName" maxlength="90" required>
     <label for="gameCategory">Category</label><select id="gameCategory"><option value="indian">Indian</option><option value="driving">Driving</option><option value="simulator">Simulator</option><option value="horror">Horror (age-appropriate titles only)</option><option value="adventure">Adventure</option></select>
     <label for="gameDescription">Short description</label><textarea id="gameDescription" maxlength="240" required></textarea>
-    <label for="gameImage">Cover image URL (https)</label><input id="gameImage" type="url" placeholder="https://..." required>
+    <label for="gameImage">Cover image URL (optional — leave blank for automatic cover)</label><input id="gameImage" type="url" placeholder="Leave blank to use an automatic game cover">
     <label for="gameLink">Official Google Play game page URL</label><input id="gameLink" type="url" placeholder="https://play.google.com/store/apps/details?id=..." required>
     <div class="admin-actions"><button type="submit">PUBLISH GAME</button></div>
    </form>
@@ -147,11 +147,18 @@ function addCard(g){
  card.dataset.name=(g.name+" "+g.category).toLowerCase();
  card.dataset.category=(g.category+" "+(g.category==="indian"?"indian":"")).toLowerCase();
  const cover=document.createElement("div");cover.className="cover c6";
- const img=document.createElement("img");img.src=g.imageUrl;img.alt=g.name+" game cover";img.loading="lazy";
+ const packageId=(g.playUrl.match(/[?&]id=([^&]+)/)||[])[1]||"";
+ const knownCovers={
+  "com.kiloo.subwaysurf":"https://play-lh.googleusercontent.com/0WDSfcGVkNLrbllx6z5GaNVA5ubkuBy5xBxfD8se188KrSqO2c-AJMRguiJMyacj5nx58-sIlJU7IXbYz18CyA=w526-h296",
+  "com.zuuks.truck.simulator.euro":"https://play-lh.googleusercontent.com/WlE-etfrGZVrFA0B1349ERM22ZI8V12-mRFfHxTroWm34fmass0CSGoFM7H0mL3Dfw"
+ };
+ const coverUrl=knownCovers[packageId]||g.imageUrl||"";
+ if(coverUrl){const img=document.createElement("img");img.src=coverUrl;img.alt=g.name+" game cover";img.loading="lazy";img.onerror=()=>{img.remove();};cover.append(img);}
+ const symbol=document.createElement("span");symbol.className="symbol";symbol.textContent=(g.category==="driving"||g.category==="simulator")?"🚚":(g.category==="indian"?"🚜":"🎮");cover.append(symbol);
  const titleWrap=document.createElement("div");
  const label=document.createElement("div");label.className="cover-label";label.textContent=(g.category||"GAME").toUpperCase();
  const title=document.createElement("div");title.className="cover-title";title.textContent=g.name;
- titleWrap.append(label,title);cover.append(img,titleWrap);
+ titleWrap.append(label,title);cover.append(titleWrap);
  const details=document.createElement("div");details.className="details";
  const tag=document.createElement("span");tag.className="tag";tag.textContent="NEW GAME";
  const h=document.createElement("h3");h.textContent=g.name;
@@ -174,7 +181,7 @@ document.getElementById("addGameForm").addEventListener("submit",async e=>{
   imageUrl:document.getElementById("gameImage").value.trim(),
   playUrl:document.getElementById("gameLink").value.trim()
  };
- if(!g.imageUrl.startsWith("https://")||!g.playUrl.startsWith("https://play.google.com/store/apps/details?id=")){
+ if((g.imageUrl && !g.imageUrl.startsWith("https://"))||!g.playUrl.startsWith("https://play.google.com/store/apps/details?id=")){
   status.textContent="Use an HTTPS cover image and an official Google Play listing URL.";return;
  }
  status.textContent="Publishing game…";
